@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-14", "comuna": "El Poblado" },
+      "geometry": { "type": "Point", "coordinates": [-75.566, 6.208] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-11", "comuna": "Laureles-Estadio" },
+      "geometry": { "type": "Point", "coordinates": [-75.595, 6.246] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-12", "comuna": "La America" },
+      "geometry": { "type": "Point", "coordinates": [-75.606, 6.252] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-16", "comuna": "Belen" },
+      "geometry": { "type": "Point", "coordinates": [-75.603, 6.230] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-9", "comuna": "Buenos Aires" },
+      "geometry": { "type": "Point", "coordinates": [-75.561, 6.246] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-6", "comuna": "Doce de Octubre" },
+      "geometry": { "type": "Point", "coordinates": [-75.581, 6.287] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-7", "comuna": "Robledo" },
+      "geometry": { "type": "Point", "coordinates": [-75.604, 6.279] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-3", "comuna": "Manrique" },
+      "geometry": { "type": "Point", "coordinates": [-75.558, 6.286] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-15", "comuna": "Guayabal" },
+      "geometry": { "type": "Point", "coordinates": [-75.589, 6.220] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-5", "comuna": "Castilla" },
+      "geometry": { "type": "Point", "coordinates": [-75.575, 6.292] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-4", "comuna": "Aranjuez" },
+      "geometry": { "type": "Point", "coordinates": [-75.564, 6.279] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-1", "comuna": "Popular" },
+      "geometry": { "type": "Point", "coordinates": [-75.555, 6.302] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-13", "comuna": "San Javier" },
+      "geometry": { "type": "Point", "coordinates": [-75.616, 6.256] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-2", "comuna": "Santa Cruz" },
+      "geometry": { "type": "Point", "coordinates": [-75.553, 6.297] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-8", "comuna": "Villa Hermosa" },
+      "geometry": { "type": "Point", "coordinates": [-75.551, 6.267] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "geoId": "comuna-10", "comuna": "La Candelaria" },
+      "geometry": { "type": "Point", "coordinates": [-75.569, 6.250] }
+    }
+  ]
+}

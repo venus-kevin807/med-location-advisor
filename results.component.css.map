@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/results/results.component.css"],
+  "sourcesContent": [".map-canvas {\r\n\tbackground:\r\n\t\tradial-gradient(circle at 30% 40%, rgba(107, 255, 143, 0.08), transparent 45%),\r\n\t\tradial-gradient(circle at 70% 65%, rgba(0, 224, 253, 0.07), transparent 48%),\r\n\t\tlinear-gradient(160deg, #081327 0%, #0d1b36 100%);\r\n}\r\n\r\n.map-image {\r\n\twidth: 100%;\r\n\theight: 100%;\r\n\tobject-fit: cover;\r\n\tfilter: saturate(0.92) brightness(0.6) contrast(1.12);\r\n}\r\n\r\n.heat-overlay {\r\n\tposition: absolute;\r\n\tinset: 0;\r\n\tpointer-events: none;\r\n\tmix-blend-mode: screen;\r\n}\r\n\r\n.heat-spot {\r\n\tposition: absolute;\r\n\ttransform: translate(-50%, -50%);\r\n}\r\n\r\n.heat-ring {\r\n\tposition: absolute;\r\n\tleft: 50%;\r\n\ttop: 50%;\r\n\ttransform: translate(-50%, -50%);\r\n\tborder-radius: 9999px;\r\n\tfilter: blur(1px);\r\n}\r\n"],
+  "mappings": ";AAAA,CAAC;AACA;AAAA,IACC;AAAA,MAAgB,OAAO,GAAG,IAAI,GAAG;AAAA,MAAE,KAAK,GAAG,EAAE,GAAG,EAAE,GAAG,EAAE,KAAK;AAAA,MAAE,YAAY,IAAI;AAAA,IAC9E;AAAA,MAAgB,OAAO,GAAG,IAAI,GAAG;AAAA,MAAE,KAAK,CAAC,EAAE,GAAG,EAAE,GAAG,EAAE,KAAK;AAAA,MAAE,YAAY,IAAI;AAAA,IAC5E;AAAA,MAAgB,MAAhB;AAAA,MAAwB,QAAQ,EAAhC;AAAA,MAAoC,QAAQ;AAC9C;AAEA,CAAC;AACA,SAAO;AACP,UAAQ;AACR,cAAY;AACZ,UAAQ,SAAS,MAAM,WAAW,KAAK,SAAS;AACjD;AAEA,CAAC;AACA,YAAU;AACV,SAAO;AACP,kBAAgB;AAChB,kBAAgB;AACjB;AAEA,CAAC;AACA,YAAU;AACV,aAAW,UAAU,IAAI,EAAE;AAC5B;AAEA,CAAC;AACA,YAAU;AACV,QAAM;AACN,OAAK;AACL,aAAW,UAAU,IAAI,EAAE;AAC3B,iBAAe;AACf,UAAQ,KAAK;AACd;",
+  "names": []
+}
